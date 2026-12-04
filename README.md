@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,666 · **Forks**: 400 · **Open issues**: 222 · **Contributors**: 17
+- **Stars**: 5,669 · **Forks**: 400 · **Open issues**: 223 · **Contributors**: 17
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 60 · **Open PRs**: 8 · **Closed issues**: 149 · **Open issues**: 73 · **Commits**: 430
+- **Releases**: 26 · **Merged PRs**: 60 · **Open PRs**: 8 · **Closed issues**: 149 · **Open issues**: 74 · **Commits**: 430
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-03 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-05 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-07 | 0 | 0 | 1 | 1 | 3 | 0 |
-| last720d | 2024-12-12 | 1 | 15 | 6 | 2 | 8 | 107 |
+| 30d | 2026-11-04 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-05 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-05 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-07 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 360d | 2025-12-09 | 0 | 0 | 1 | 1 | 4 | 0 |
+| last720d | 2024-12-14 | 1 | 15 | 6 | 2 | 9 | 107 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for editly lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:26:02Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:44:10Z._
