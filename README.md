@@ -30,8 +30,8 @@ Overall score: **3.1 / 10**
 
 Lowest-scoring checks:
 
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Code-Review** (0/10) — Found 0/6 approved changesets -- score normalized to 0
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,691 · **Forks**: 407 · **Open issues**: 223 · **Contributors**: 17
+- **Stars**: 5,693 · **Forks**: 408 · **Open issues**: 223 · **Contributors**: 17
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-07-04 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 360d | 2026-01-05 | 0 | 0 | 1 | 1 | 4 | 0 |
-| last720d | 2025-01-10 | 1 | 15 | 6 | 2 | 9 | 107 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-07-05 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 360d | 2026-01-06 | 0 | 0 | 1 | 1 | 4 | 0 |
+| last720d | 2025-01-11 | 1 | 15 | 6 | 2 | 9 | 107 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for editly lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:25:25Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:40:39Z._
